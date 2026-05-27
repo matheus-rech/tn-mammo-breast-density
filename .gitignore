@@ -1,0 +1,19 @@
+# Dataset images (large binary files — tracked separately via PhysioNet)
+tn-mammo-breast-density/TNMammo/images/
+
+# Model checkpoints
+experiments/
+*.pt
+*.pth
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Editor / OS
+.omc/
+.idea/
+.vscode/
